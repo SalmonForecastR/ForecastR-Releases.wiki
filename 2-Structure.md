@@ -34,7 +34,7 @@ The App is an interface to the functions in the package, letting users load in a
 - generate various reports (pdf or word)
 
 
-For detailed instructions, see the **LINK TO APP WIKI PAGE**
+For detailed instructions, see the [Using the App wiki page](https://github.com/SalmonForecastR/ForecastR-Releases/wiki/3-Using-the-ForecastR-App)
 
 
 ## For Developers
