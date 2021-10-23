@@ -23,7 +23,7 @@ The package contains code for fitting alternative models, calculating forecasts,
 - do the model ranking, and 
 - present a forecast based on the best model. 
 
-See sample code **LINK TO CODE EXAMPLE WIKI PAGE**
+See sample code in the [Using the app wiki page](https://github.com/SalmonForecastR/ForecastR-Releases/wiki/4-Using-the-ForecastR-package).
 
 ## Using the App to Explore Model Settings (*For Everybody*)
 The App is an interface to the functions in the package, letting users load in an input file, then:
