@@ -41,7 +41,7 @@ For detailed instructions, see the **LINK TO APP WIKI PAGE**
 
 ### Overall Structure of the *ForecastR* Package
 
-For each new model M, you need to work through 5 steps:
+For each new model M, you need to work through 6 steps:
 
 1) build 3 functions: data check function to verify that inputs have all the required components, estimation function doing the parameter estimation, and point forecast function that applies the model fit to a new input. Note: Some estimation function call a separate fitting function (e.g. lm.fit)
 
@@ -50,6 +50,8 @@ For each new model M, you need to work through 5 steps:
 3) Make sure the new model works within the fitModel() wrapper function.
 
 4) Make sure the outputs from fitModel() for this model work within the calcFC() wrapper function.
+
+5) Make sure the inputs and outputs for this model work within the multiFC() wrapper function.
 
 5) Make sure the model inputs and outputs work within the Shiny app. 
 
