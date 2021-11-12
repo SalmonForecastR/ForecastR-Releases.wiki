@@ -1,23 +1,14 @@
 ## File Structure
 
-### Settings
+The input files are set up to include both the data and the forecast specifications in a flexible format. *ForecastR* can handle data with age structure or without age structure. 
 
-### Abundance
+Sample  input files are available [here](https://www.dropbox.com/sh/7pdqfmvn16v59uk/AAB52T_T8ItI0uEsjyk6PVXxa?dl=0). 
 
-### Covariates
+Note:
 
-
-
-## prepData() Function
-
-### Input Files
+* you can delete age classes you don't need
+* FOrecastR can't handle NA observations or blank records at this time
 
 
 
-### Output Object
-
-
-
-
-### Illustration
 
