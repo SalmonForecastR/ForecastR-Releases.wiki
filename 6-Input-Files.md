@@ -7,7 +7,7 @@ Sample  input files are available [here](https://www.dropbox.com/sh/7pdqfmvn16v5
 Note:
 
 * you can delete age classes you don't need, or add additional cohorts
-* FOrecastR can't handle NA observations or blank records at this time
+* ForecastR can't handle NA observations or blank records at this time
 
 
 
