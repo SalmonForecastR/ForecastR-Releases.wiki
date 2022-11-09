@@ -42,7 +42,7 @@ For RY-2, RY-4, or any other desired time lag, naïve time series models predict
 run at age a for the return year RY + 1 from escapement at age a for the previous n return years
 corresponding to that same age as:
 
-$A_{RY+1,a} = frac{{\sum_{i=0}^{n} A_{RY-i,a}}}{n-1} + \epsilon$
+$A_{RY+1,a} = \frac{{\sum_{i=0}^{n} A_{RY-i,a}}}{n-1} + \epsilon$
 
 
 ## Time Series Models 
