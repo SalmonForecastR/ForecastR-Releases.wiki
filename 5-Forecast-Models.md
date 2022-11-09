@@ -44,6 +44,29 @@ corresponding to that same age as:
 
 $A_{RY+1,a} = \frac{\sum_{i=0}^{n} A_{RY-i,a}}{n-1} + \epsilon$  **FIX**
 
+## Return Rate (Mechanistic) Models
+
+The ‘return rate’ forecast method is commonly used to forecast terminal run sizes for several Washington Coast and Puget Sound natural and hatchery salmon stocks. The basic estimators for the total and age-specific terminal runs are:
+
+** 𝑇𝑅𝑅𝑌= Σ𝑇𝑅𝑅𝑌,𝑎𝑎 max𝑎 min 𝑇𝑅𝑅𝑌,𝑎= 𝑁𝐵𝑌 ∙ 𝑟𝑎  FIX**
+
+where:
+* TRRY,a = the terminal return of age a fish during return year RY
+* NBY = the number of outmigrant juveniles from brood year BY = RY - a contributing to the upcoming year’s return
+* ra = the average terminal return per outmigrant for age a fish for the n most recent broods,
+
+**𝑟𝑎= Σ 𝑇𝑅𝑖,𝑎𝐵𝑌𝑖=𝐵𝑌−𝑛Σ 𝑁𝑖𝐵𝑌𝑖=𝐵𝑌−𝑛 FIX**
+
+For the return rate forecast method, there are several variations due to:
+(i) Varying forecast response variables, i.e., terminal run, escapement, etc.
+(ii) Varying measures of freshwater production (i.e., releases, outmigrants, or spawners) for contributing broods
+(iii) Varying numbers of years n contributing to the mean return rate, and
+(iv) The degree of age specificity for return rates (i.e., there are stocks for which the return is computed using a constant return age structure).
+The table below shows a numerical example of this mechanistic model using hypothetical data. Note that this process requires access to total outmigrants in 2010 in order to forecast the 2013 age-3 adult returns.
+
+
+
+
 
 ## Time Series Models 
 
