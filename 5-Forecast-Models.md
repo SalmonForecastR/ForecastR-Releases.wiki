@@ -30,6 +30,13 @@ START------- |
 
 ```
 
+## Naive Models
+
+Several naïve models (i.e., simple time series models without explicitly modeled mechanisms) have performed well forecasting Pacific salmon escapements (Haeseker et al. 2008). In ForecastR, naïve time series models are used to predict escapement or terminal run at age a for the return year RY + 1 from escapement or terminal run at age a for the return years RY, RY-2, RY-4, thus representing naïve models based on the age-specific abundance of the current year, the last three years or the last 5 years, respectively.
+
+For model RY, the naïve time series model predicts escapement or terminal run at age a for the return year RY+ 1 from escapement or terminal run at age a based on the equation:
+
+$A_{RY+1,a} = A_{RY,a} + \epsilon$
 
 ## Time Series Models 
 
