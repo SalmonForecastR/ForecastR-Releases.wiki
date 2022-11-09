@@ -31,8 +31,11 @@ START------- |
 ```
 
 
-## ARIMA Models 
+## Time Series Models 
 
+ForecastR currently includes 2 types of time series model: ARIMA and Exponential Smoothing
+
+### ARIMA Models
 
 ARIMA models are a general class of models for forecasting a univariate time series which can be
 stationarized by transformations such as differencing and logging (Chatfield 2004). The acronym
