@@ -1,3 +1,10 @@
+## Model Types
+
+The original design of ForecastR involved the generation of age-specific or total-abundance forecasts using several forecasting approaches, including: (i) simple and complex sibling regressions with the ability to include environmental/biological covariates; (ii) time series models such as ARIMA, exponential smoothing, and naïve models (based on any number of preceding years in abundance time series); and (iii) mechanistic models such as average return rate models that depend on auxiliary data such as the number of outmigrant juveniles, the number of hatchery fish released or the number of spawners in previous years. For both age-structured and non-age-structured data, AIC-based model selection takes place within model types (e.g., ARIMA and exponential smoothing) prior to model ranking across model types based on the above mentioned metrics of retrospective evaluation.
+
+Applicable models depend on the structure of data loaded in by the user (app options respond to data structure).
+
+
 () denotes models not planned for the current phase
 
 ```
