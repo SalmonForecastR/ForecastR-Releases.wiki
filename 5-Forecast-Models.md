@@ -134,22 +134,28 @@ The **ets()** function from the R package "forecast" is used in this report to i
 
 ### Simple Sibling Regression
 
-**Insert TEXT **
+**Insert TEXT**
 
 
 ### Log Power Sibling Regression
 
-**Insert TEXT **
+**Insert TEXT**
 
-## Pooled Sibling Regression Models (Simple, LogPower)
+### Pooled Sibling Regression Models (Simple, LogPower)
 
-**Insert TEXT**																												
+
+**Insert TEXT**
+
+																										
 
 ### Sibling Regressions with Time-Varying Parameters (Kalman Filter)
 
 **Insert TEXT AND TABLES**
 
 ### Generalized Linear Models (GLM) Sibling Regressions
+
+
+**Insert TEXT**
 
 
 
