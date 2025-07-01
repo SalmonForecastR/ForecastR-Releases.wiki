@@ -55,7 +55,7 @@ read in the data
 ```
 specify the models
 ```
-> settings.use <- list(Naive1 = list(model.type="Naive",settings=list(avg.yrs=1)),
+> settings.use <- list(Naive1 = list(
 >				Naive3 = list(model.type="Naive",settings=list(avg.yrs=3)),
 >				Naive5 = list(model.type="Naive",settings=list(avg.yrs=5)),
 >				SibRegSimple = list(model.type="SibRegSimple",settings=NULL),
