@@ -55,17 +55,17 @@ read in the data
 ```
 specify the models
 ```
-> settings.use <- list(Naive1 = list(
->				Naive3 = list(model.type="Naive",settings=list(avg.yrs=3)),
->				Naive5 = list(model.type="Naive",settings=list(avg.yrs=5)),
->				SibRegSimple = list(model.type="SibRegSimple",settings=NULL),
->				SibRegLogPower =  list(model.type="SibRegLogPower",settings=NULL),
->				SibRegKalman =  list(model.type="SibRegKalman",settings=NULL),
->				TimeSeriesArimaBC = list(model.type="TimeSeriesArima",settings=list(BoxCox=TRUE)),
->				TimeSeriesArimaNoBC = list(model.type="TimeSeriesArima",settings=list(BoxCox=FALSE)),
->				TimeSeriesExpSmoothBC = list(model.type="TimeSeriesExpSmooth",settings=list(BoxCox=TRUE)),
->				TimeSeriesExpSmoothNoBC = list(model.type="TimeSeriesExpSmooth",settings=list(BoxCox=FALSE))
->				)
+> settings.use <- list(
+>			Naive3 = list(model.type="Naive",settings=list(avg.yrs=3)),
+>			Naive5 = list(model.type="Naive",settings=list(avg.yrs=5)),
+>			SibRegSimple = list(model.type="SibRegSimple",settings=NULL),
+>			SibRegLogPower =  list(model.type="SibRegLogPower",settings=NULL),
+>			SibRegKalman =  list(model.type="SibRegKalman",settings=NULL),
+>			TimeSeriesArimaBC = list(model.type="TimeSeriesArima",settings=list(BoxCox=TRUE)),
+>			TimeSeriesArimaNoBC = list(model.type="TimeSeriesArima",settings=list(BoxCox=FALSE)),
+>			TimeSeriesExpSmoothBC = list(model.type="TimeSeriesExpSmooth",settings=list(BoxCox=TRUE)),
+>			TimeSeriesExpSmoothNoBC = list(model.type="TimeSeriesExpSmooth",settings=list(BoxCox=FALSE))
+>			)
 ```
 Run all these forecasts and do retrospective test for each
 ```
