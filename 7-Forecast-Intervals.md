@@ -17,13 +17,23 @@ ForecastR currently includes 3 alternative methods for estimating forecast inter
 
 Text
 
+https://cran.r-project.org/web/packages//meboot/vignettes/meboot.pdf
+
+
 #### Implementation in R
-Text
+
+https://cran.r-project.org/web/packages/meboot/index.html
+
 
 ### Bootstrap Intervals - STL
 #### Theory
 
 Text
+
+https://www.geeksforgeeks.org/data-analysis/seasonal-decomposition-of-time-series-by-loess-stl/
+
+https://www.statsmodels.org/dev/examples/notebooks/generated/stl_decomposition.html
+
 
 #### Implementation in R
 Text
