@@ -69,9 +69,16 @@ specify the models
 ```
 Run all these forecasts and do retrospective test for each
 ```
-> multiresults.retro <- multiFC(data.file=data.use,settings.list=settings.use,
->						do.retro=TRUE,do.boot=FALSE,out.type="short",
->						retro.min.yrs=15,tracing=FALSE)
+> multiresults.retro <- multiFC(data.file=data.use,
+>                              settings.list=settings.use,
+>                              do.retro=TRUE,
+>                              retro.min.yrs = 15,
+>                              out.type = "short",
+>                              int.type = "Retrospective",
+>                              int.n = 100,
+>                              boot.type = "meboot",
+>                              tracing = FALSE
+>                              )
 ```
 Do the ranking (using the first of the alternative retrospective summaries)
 ```
