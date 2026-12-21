@@ -4,7 +4,7 @@
 
 *Note: These settings are selected on the left-hand panel in the "Compare" Tab.*
 
-### 1.1: Choose An Evaluation Type
+### Step 1.1: Choose An Evaluation Type
 
 The first basic choice is how to calculate performance measures for each individual model. 
 
@@ -20,7 +20,7 @@ See details and an example on the [Performance Evaluation Wiki Page](https://git
 
 
 
-### 1.2 Choose Performance Measures
+### Step 1.2 Choose Performance Measures
 
 The second basic choice is which of the calculated performance measures to use for model ranking.
 
