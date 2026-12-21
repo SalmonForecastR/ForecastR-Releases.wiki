@@ -53,16 +53,12 @@ Note: Another approach is to get residuals from a *jackknife* test (i.e. drop a 
 
 *Note that options 1 and 2 will always be the same for the youngest age, and options 2 and 3 will always be the same for the oldest age and the total. Also note that the total performance measure is based on the "total residuals =  Total FC - Total Obs", with both the Total FC and the Total Obs being simply the sum of the age-specific values.*
 
-For an illustration of these 3 options, see the schematic at  [this issue](https://github.com/avelez-espino/Ck-ForecastR-Releases/issues/16) (TRANSFER HERE)
 
-
+### Illustration of Retrospective Options
 
 * Using the  data file *FinalSampleFile_WithAge_exclTotal.csv* (Atnarko 2018 FC), let's do a retrospective test with a minimum of 15 years (*doRetro()* with *min.yrs =15*)
 * This gives us retrospective residuals for each age class starting in 2005.
 * However, the number of years used for each model fit (each retrospective year) differs by age class, as shown in the table below.
-
-
-
 
 ![Retro_Example](https://user-images.githubusercontent.com/30556192/54143805-d1ed3180-43e7-11e9-9faf-ee9d5b0d22a3.png)
 
