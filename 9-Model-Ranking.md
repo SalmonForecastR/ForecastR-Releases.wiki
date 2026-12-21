@@ -1,15 +1,33 @@
+**forecastR allows users to quickly and easily test many variations of model ranking, in order to support interactive explorations while testing the robustness of conclusions.**
+
 ## Step 1: Choose Basic Settings For Model Ranking
 
 *Note: These settings are selected on the left-hand panel in the "Compare" Tab.*
 
-### Choose An Evaluation Type
+### 1.1: Choose An Evaluation Type
+
+The first basic choice is how to calculate performance measures for each individual model. 
+
+There are currently 4 options available, falling into 2 basic types:
+
+- Use the fitted values (i.e., residuals from the model fit)
+- Use the retrospective values (i.e. residuals from the user-selected time window for retrospective testing). For the retrospective option, there are 3 variations for handling calculating performance measures for age-structured data, because the number of available retrospective residuals available varies by age class.  Users can choose to use either *balanced years retrospective* (same retrospective years for all ages and Total, covering the time window with *min.years* for the oldest age class), *constant years retrospective* (all available retrospective years for each age, within time window defined by *min.yrs* for the youngest age), or *variable years retrospective* (use variable number of retrospective years, but same number of years for each age-specific model fit). 
+
+The default setting is to use *balanced years retrospective* performance measures.
+
+See details and an example on the [Performance Evaluation Wiki Page](https://github.com/SalmonForecastR/ForecastR-Releases/wiki/8-Performance-Evaluation#retrospective-performance)
 
 
 
-### Choose Performance Measures
+
+### 1.2 Choose Performance Measures
+
+The second basic choice is which of the calculated performance measures to use for model ranking.
+
 
 * Rank models based on 1 of the performance measures, or some aggregate index of multiple, user-selected performance measures. (See list of performance measures [here](https://github.com/SalmonForecastR/ForecastR-Releases/wiki/8-Performance-Evaluation#performance-measures))
-* Default setting is to include all 6 alternative performance measures (with equal weighting)
+
+The default setting is to include all 6 alternative performance measures (with equal weighting)
 
 
 ### 
