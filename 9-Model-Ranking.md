@@ -44,7 +44,7 @@ In cases when the ordinal ranking (which is the default approach) produces the s
 
 ## Step 2: Review Alternative Ranking Approaches
 
-*Note: These alternatives are part of the standard output on the "Compare" Tab. You see them when selecting the "Model Selection" Tab or the "Ranking Details" Tab.
+*Note: These alternatives are part of the standard output on the "Compare" Tab. You see them when selecting the "Model Selection" Tab or the "Ranking Details" Tab.*
 
 *forecastR* currently shows 3 alternatives :
 
