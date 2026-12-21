@@ -57,4 +57,21 @@ For an illustration of these 3 options, see the schematic at  [this issue](https
 
 
 
+* Using the  data file *FinalSampleFile_WithAge_exclTotal.csv* (Atnarko 2018 FC), let's do a retrospective test with a minimum of 15 years (*doRetro()* with *min.yrs =15*)
+* This gives us retrospective residuals for each age class starting in 2005.
+* However, the number of years used for each model fit (each retrospective year) differs by age class, as shown in the table below.
+
+
+
+
+![Retro_Example](https://user-images.githubusercontent.com/30556192/54143805-d1ed3180-43e7-11e9-9faf-ee9d5b0d22a3.png)
+
+This gives us 3 options for calculating performance measures based on the retrospective residuals (e.g. Mean Raw Error).
+
+Type | Use | Marked with|Retro years used
+-- | -- | -- | --
+All - Constant Years | All resids (min yrs for youngest) | green area | 2005 to 2017 for all age classes and the total
+All - Variable Years | Min yrs by Age | darkblue  numbers  | 2005-2017 for age 3, 2006-2017 for age 4, 2007 to 2017 for age 5, 2008-2017 for Age6 and the total
+Balanced | Min yrs for oldest | box  | 2008-2017 for all ages and the total
+
 
