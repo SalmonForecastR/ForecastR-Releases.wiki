@@ -1,6 +1,9 @@
+## Basic Variations
 
-* Uses one of the performance measures, or some aggregate index
+* Rank models based on 1 of the performance measures, or some aggregate index of multiple, user-selected performance measures
 * Done by age class, or for the total forecast.
+
+
 * 3 basic options:
    * Choose best performing model by age, then add the forecasts (Total_SumBestByAge)
        * This option take the residuals for each age class, calculates the performance measures for each age class, 
