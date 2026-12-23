@@ -39,14 +39,20 @@ Ranks of model relative performance are commonly calculated on an ordinal scale 
 
 In cases when the ordinal ranking (which is the default approach) produces the same best average rank for more than one model, scaled ranking can be useful to identify a winner model.
 
-
-
-
-![RankingExample_SinglePMScaledRankingOn](https://github.com/user-attachments/assets/60d4bffc-cab9-40d6-a98a-1ad3c4ae8826)
-
+**Ranking Example 1**
+For this example, the settings are to use only 1 performance measure (MAPE) and scaled ranking is turned off.
+For age 3, the six candidate models receive integer ranks from 1 to 6. For age 4, two of the models are tied for 2nd place, so both receive a rank of 2.5. The *Total.rank* is based on residuals for the total forecast (some of all ages), while the *rank.sum* is sum of age-specific ranks. For example, *TSArimaBC* has rank 1 for Age 3, rank 5 for Age 4, rank 4 for Age 5, and rank 1 for Age 6, giving a rank.sum of 11. The table is sorted based on rank.sum.
 
 
 ![RankingExample_SinglePMScaledRankingOn](https://github.com/user-attachments/assets/e1c7f18d-f1b1-4624-b2cf-71547017efa9)
+
+
+**Ranking Example 2**
+
+All settings for this example are the same, except that *scaled ranking* is turned on. Ranks for each model range from 0 to 6, with intermediate ranks scaled based on the relative value of the performance measure. *TSArimaBC* is still the highest-ranked model for Age 3. *TSExpSmoothBC* is still the second highest-ranked model but instead of rank = 2 2, it gets rank = 0.67. This way models that are "close" second rise up in the *rank.sum* compared to models that are "distant" second., and similarly for lower ranks. Another way of thinking about this is: with scaled ranking, any performance measure that results in very similar performance is down-weighted in the overall rank, while a performance measure with a wide spread of values has more influence on the overall rank.
+
+![RankingExample_SinglePMScaledRankingOn](https://github.com/user-attachments/assets/60d4bffc-cab9-40d6-a98a-1ad3c4ae8826)
+
 
 
 ## Step 2: Review Alternative Ranking Approaches
