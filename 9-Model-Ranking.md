@@ -42,6 +42,13 @@ In cases when the ordinal ranking (which is the default approach) produces the s
 
 
 
+![RankingExample_SinglePMScaledRankingOn](https://github.com/user-attachments/assets/60d4bffc-cab9-40d6-a98a-1ad3c4ae8826)
+
+
+
+![RankingExample_SinglePMScaledRankingOn](https://github.com/user-attachments/assets/e1c7f18d-f1b1-4624-b2cf-71547017efa9)
+
+
 ## Step 2: Review Alternative Ranking Approaches
 
 *Note: These alternatives are part of the standard output on the "Compare" Tab. You see them when selecting the "Model Selection" Tab or the "Ranking Details" Tab.*
